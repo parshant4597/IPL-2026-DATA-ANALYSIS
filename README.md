@@ -1,0 +1,1 @@
+echo "# IPL-2026-DATA-ANALYSIS" >> README.md
